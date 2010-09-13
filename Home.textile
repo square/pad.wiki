@@ -1,4 +1,4 @@
 Welcome to the official Etherpad Foundation wiki!
 
 In addition to the overview documentation you'll find here, please take
-a look at http://doc.etherpad.org for more details.
+a look at "http://http://doc.etherpad.org":http://doc.etherpad.org for more details.
