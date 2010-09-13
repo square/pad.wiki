@@ -21,7 +21,16 @@ and it references a bunch of other things:
     * "https://wiki.ubuntu.com/Etherpad":https://wiki.ubuntu.com/Etherpad
     * "http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html":http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html
 
-While following this guide (on CentOS), also consider the following in the appropriate guide sections:
+More sources:
+    * http://mclear.co.uk/2010/03/10/installing-etherpad-on-debian/
+    * http://mclear.co.uk/2009/12/21/etherpad-ssl-https-pro-setup/
+    * http://mclear.co.uk/2010/02/18/installing-etherpad-on-windows-cygwin/
+    * http://bitbucket.org/gyokuro/etherpad-win/wiki/Home
+
+
+h2. Tips&tricks when installing on CentOS
+
+While following this guide   "http://code.google.com/p/etherpad/wiki/Instructions":http://code.google.com/p/etherpad/wiki/Instructions  on CentOS, also consider the following in the appropriate guide sections:
 
 h3. DNS
 
