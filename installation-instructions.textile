@@ -12,6 +12,15 @@ but a more comprehensive and thorough guide which covers installing on CentOS 5.
 
   "http://pauleira.com/13/installing-etherpad/":http://pauleira.com/13/installing-etherpad/
 
+and it references a bunch of other things:
+
+    * "http://etherpad.com/ep/pne-manual/configuration-guide":http://etherpad.com/ep/pne-manual/configuration-guide
+    * "http://etherpad.com/ep/pne-manual/installation-guide":http://etherpad.com/ep/pne-manual/installation-guide
+    * "http://code.google.com/p/etherpad/wiki/Instructions":http://code.google.com/p/etherpad/wiki/Instructions
+    * "http://code.google.com/p/etherpad/wiki/FAQ":http://code.google.com/p/etherpad/wiki/FAQ
+    * "https://wiki.ubuntu.com/Etherpad":https://wiki.ubuntu.com/Etherpad
+    * "http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html":http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html
+
 While following this guide (on CentOS), also consider the following in the appropriate guide sections:
 
 h3. DNS
