@@ -68,6 +68,7 @@ mv pad /usr/local/etherpad
 
 ----
 
+Add your domain to the superdomain section:
 nano /usr/local/etherpad/etherpad/src/etherpad/globals.js
 
 ----
