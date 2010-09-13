@@ -14,17 +14,17 @@ platform.
 
 The main dependencies are:
 
-    * Java 1.6 (tested with Sun's 1.6.0_10, atm java-1.6.0-openjdk does NOT work)
+    * Java 1.6 (tested with Sun's 1.6.0_10, with java-1.6.0-openjdk YMMV)
     * Scala 2.7 (tested with 2.7.4)
     * MySQL Server 5.1 (tested with 5.1.41)
     * mysql-connector-java (tested with 5.1.0)
 
 |_. Fedora                            |_. Ubuntu           |_. Mac OS X |
-| download and install java from sun  | apt-get install ...| ... |
-| yum install scala                   | apt-get install ...| ... |
-| yum install mysql-server            | apt-get install ...| ... |
-| yum install mysql-connector-java    | apt-get install ...| ... |
-| yum install git                     | apt-get install ...| ... |
+| download and install java from sun  | apt-get install sun-java6-jdk| ... |
+| yum install scala                   | apt-get install scala| ... |
+| yum install mysql-server            | apt-get install  mysql-server| ... |
+| yum install mysql-connector-java    | apt-get install libmysql-java| ... |
+| yum install git                     | apt-get install git-core| ... |
 
 Note: In order to set up mysql on Fedora you may want to
 look at some instructions, e.g.
@@ -32,9 +32,8 @@ look at some instructions, e.g.
 "http://www.flmnh.ufl.edu/linux/install_apache.htm":http://www.flmnh.ufl.edu/linux/install_apache.htm
 
 ----
-Adding this to the end of /etc/profile  (Note that on Fedora some of the
-version numbers are different from the available versions of things on Ubuntu;
-check your local distro.)
+Add this to the end of /etc/profile  (Note that the version numbers are
+different from distro to distro; check your local distro.)
 
 umask 022
 export PATH
@@ -46,7 +45,7 @@ export PATH="/usr/bin:/usr/bin:/usr/java/jdk1.6.0_19/bin:$PATH"
 export MYSQL_CONNECTOR_JAR="/usr/share/java/mysql-connector-java-5.1.8.jar"
 export JAVA_HOME SCALA_HOME JAVA SCALA MYSQL_CONNECTOR_JAR PATH
 
-A quick and dirty compatibility fix:
+You may need this quick and dirty compatibility fix:
 
 ln -s  /usr/share/java/lib/scala/scala-library.jar /usr/share/java/lib/scala-library.jar
 
@@ -81,10 +80,14 @@ bin/rebuildjar.sh
 
 ----
 
+To avoid frustration, if you don't have a lot of ram available, read "Troubleshooting" below now.
+Once you're happy,
+
 bin/run-local.sh
 
 ----
-Trouble shooting:
+
+Troubleshooting:
 
 If you see
 
@@ -94,15 +97,40 @@ Could not reserve enough space for object heap
 when you try to run the web server, it can be resolved by decreasing the size of the needed heap. Edit bin/run-local.sh and change the variable MXRAM from 1G to something smaller (256m should do the trick), then try running bin/run-local.sh again. 
 
 ----
-Browse to:
-http://localhost:9000
+
+Browse to: http://localhost:9000
 
 ----
 
-How d'you get it to show up without the portnumber?
+How d'you get it to show up without that obnoxious portnumber?
 
 ----
 
 How to turn on the various plugins, e.g. twitterStyleTags?
 
 /ep/admin, click plugin manager, disable/enable the twitterStyleTags plugin
+
+----
+
+How to make pro work?
+
+Edit /usr/local/etherpad/trunk/etherpad/src/main.js
+
+Replace all instances of etherpad.com with yourdomain.com
+
+Edit /usr/local/etherpad/trunk/etherpad/src/static/crossdomain.xml
+
+Add to the obvious section
+
+<allow-access-from domain="yourdomain.com" to-ports="*"/>
+<allow-access-from domain="*.yourdomain.com" to-ports="*"/>
+
+Edit /usr/local/etherpad/trunk/etherpad/src/etherpad/pro/pro_utils.js
+
+Replace
+
+var fromDomain = 'etherpad.com';
+
+with
+
+var fromDomain = 'yourdomain.com';
