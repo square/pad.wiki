@@ -1,0 +1,93 @@
+This page will get into the nitty gritty details of hacking Etherpad,
+outline all of the features and what you can do with them.
+The content should eventually get to be like the
+"GNU EMACS LISP Manual":http://www.gnu.org/software/emacs/manual/elisp.html
+or thereabouts.
+
+For the moment, this page will just outline some of the key terms and ideas
+in Etherpad/Appjet -- terms picked out of the results of find ./ which can be
+expanded to a sort of glossary at first!
+
+----
+
+etherpad
+
+git
+
+database
+
+licensing
+
+testing
+
+debug
+
+billing
+
+usage stats
+
+importexport
+
+statistics
+
+metrics
+
+log files
+
+pro account
+
+sessions
+
+controls
+
+users
+
+active pads
+
+migrations
+
+security
+
+pad events
+
+pad utilities
+
+collaboration
+
+plugins
+
+twitterStyleTags
+
+vidplayer
+
+images
+
+about
+
+jquery
+
+blog
+
+timeslider
+
+backshadow
+
+css
+
+templates
+
+infrastructure
+
+scala
+
+ace
+
+jars
+
+openofficeservice
+
+net.appjet.common
+
+rhino
+
+yuicompressor
