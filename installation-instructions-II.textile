@@ -72,6 +72,10 @@ grant all privileges on etherpad.* to 'etherpad'@'localhost' identified by 'make
 cd /usr/local/etherpad/etherpad/
 bin/rebuildjar.sh
 
+----
+cd infrastructure/ace; bin/make normal etherpad
+----
+
 bin/run-local.sh
 
 ----
