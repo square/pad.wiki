@@ -1,0 +1,2 @@
+Ideally this would include "full" installation instructions.
+It can also be used as a place to talk about building packages for popular distros.
