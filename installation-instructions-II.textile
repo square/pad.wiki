@@ -32,10 +32,10 @@ look at some instructions, e.g.
 "http://www.flmnh.ufl.edu/linux/install_apache.htm":http://www.flmnh.ufl.edu/linux/install_apache.htm
 
 ----
-Add this to the end of /etc/profile  (Note that the version numbers are
-different from distro to distro; check your local distro.)
+Add something like this to the end of /etc/profile  (Note that the version numbers
+are different from distro to distro; check your local distro.)
 
-umask 022
+*Fedora version*
 export PATH
 export JAVA_HOME="/usr/java/jdk1.6.0_19"  
 export SCALA_HOME="/usr/share/java"
@@ -44,8 +44,20 @@ export SCALA="/usr/bin/scala"
 export PATH="/usr/bin:/usr/bin:/usr/java/jdk1.6.0_19/bin:$PATH"
 export MYSQL_CONNECTOR_JAR="/usr/share/java/mysql-connector-java-5.1.8.jar"
 export JAVA_HOME SCALA_HOME JAVA SCALA MYSQL_CONNECTOR_JAR PATH
+umask 022
 
-You may need this quick and dirty compatibility fix:
+*Ubuntu version*
+export PATH
+export JAVA_HOME="/usr/lib/jvm/java-6-sun"
+export SCALA_HOME="/usr/share/java"
+export JAVA="/usr/bin/java"
+export SCALA="/usr/bin/scala"
+export PATH="/usr/bin:/usr/bin:/usr/local/mysql/bin:$PATH"
+export MYSQL_CONNECTOR_JAR="/usr/share/java/mysql-connector-java-5.1.10.jar"
+export JAVA_HOME SCALA_HOME JAVA SCALA MYSQL_CONNECTOR_JAR PATH
+umask 022
+
+You may need this quick and dirty compatibility fix if the latter file doesn't exist:
 
 ln -s  /usr/share/java/lib/scala/scala-library.jar /usr/share/java/lib/scala-library.jar
 
@@ -81,9 +93,13 @@ bin/rebuildjar.sh
 ----
 
 To avoid frustration, if you don't have a lot of ram available, read "Troubleshooting" below now.
-Once you're happy,
+And once you're happy,
 
 bin/run-local.sh
+
+----
+
+Maybe take a look at the screen man page?
 
 ----
 
