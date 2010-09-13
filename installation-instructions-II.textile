@@ -121,9 +121,11 @@ Browse to: http://localhost:9000
 
 How d'you get it to show up without that obnoxious portnumber?
 
+Edit etc/etherpad.localdev-default.properties and change listen = 9000 to listen = 80
+
 ----
 
-How to turn on the various plugins, e.g. twitterStyleTags?
+How d'you turn on the various plugins, e.g. twitterStyleTags?
 
 /ep/admin, click plugin manager, disable/enable the twitterStyleTags plugin
 
