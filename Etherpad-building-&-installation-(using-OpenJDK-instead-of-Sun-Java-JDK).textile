@@ -82,4 +82,4 @@ h2. Launch Etherpad and create a init.d script
 
 Run the ./bin/run.sh.
 
-You can write a /etc/init.d/etherpad or edit the exemple in debian/etherpad.init. Don't forget to execute _update-rc.d etherpad defaults 99_.
+You can write a /etc/init.d/etherpad or edit the example in debian/etherpad.init. Don't forget to execute _update-rc.d etherpad defaults 99_.
