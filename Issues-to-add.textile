@@ -1,2 +1,4 @@
 We still need to add/copy/collate/crosscheck the long list of "legacy" feature
 requests from http://uservoice.etherpad.com/forums/17280-feature-requests. --holtzermann17
+
+Also see  http://etherpad.com/CPRlj1ir7s
