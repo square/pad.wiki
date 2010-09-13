@@ -1,0 +1,25 @@
+Etherpad has not been packaged for neat installation. There is a brief guide here:
+
+  "http://code.google.com/p/etherpad/wiki/Instructions":http://code.google.com/p/etherpad/wiki/Instructions
+
+but a more comprehensive and thorough guide which covers installing on CentOS 5.3 is here:
+
+  "http://pauleira.com/13/installing-etherpad/":http://pauleira.com/13/installing-etherpad/
+
+While following this guide (on CentOS), also consider the following in the appropriate guide sections:
+
+h3. DNS
+
+ * Put Etherpad on it's own top level domain (example.org) instead of a subdomain (etherpad.example.org) otherwise you will get errors when it runs. Wildcard subdomains are then at *.example.org instead of *.etherpad.example.org.
+
+h3. Java
+
+ * Download the Sun Java SDK self installing RPM version and install it
+ * yum install jpackage-utils
+ * Then add the __jpackage__ repository 
+ * Then yum install mysql-connector-java. This will install openjdk and a lot of other packages, but that is OK.
+ * (If you configure the jpackage repository before installing jpackage-utils, you get a missing dependency error later)
+
+h3. sslkeystore
+
+ * The folder he suggests ( /appjet/data ) does not exist by default. It is created when you try to run the server. Either create it manually or run the server and let it fail then use the folder.
