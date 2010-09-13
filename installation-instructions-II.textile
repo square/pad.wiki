@@ -96,3 +96,5 @@ http://localhost:9000
 ----
 
 How d'you get it to show up without the portnumber?
+
+How to turn on the various plugins, e.g. twitterStyleTags?
