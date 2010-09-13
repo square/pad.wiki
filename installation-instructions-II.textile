@@ -106,12 +106,16 @@ Maybe take a look at the screen man page?
 
 Troubleshooting:
 
-If you see
+* If you see
 
 Error occurred during initialization of VM
 Could not reserve enough space for object heap
 
 when you try to run the web server, it can be resolved by decreasing the size of the needed heap. Edit bin/run-local.sh and change the variable MXRAM from 1G to something smaller (256m should do the trick), then try running bin/run-local.sh again. 
+
+* If you ever have scala problems with infrastructure/bin/makejar.sh look closely if it might be caused by gcj.
+
+apt-get remove libgcj-common java-gcj-compat-headless java-gcj-compat gcj-4.3-base
 
 ----
 
