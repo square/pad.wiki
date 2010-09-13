@@ -2,6 +2,10 @@ Ideally this would include "full" installation instructions.
 It can also be used as a place to talk about building packages for popular distros.
 For the moment you may want to look at [[installation-instructions]] instead.
 
+The following is heavily derivative from
+http://mclear.co.uk/2010/03/10/installing-etherpad-on-debian/:http://mclear.co.uk/2010/03/10/installing-etherpad-on-debian/
+but the goal is to make it comprehensive eventually!
+
 ----
 
 I'm going to run through an installation on Fedora, but
@@ -15,7 +19,7 @@ The main dependencies are:
     * MySQL Server 5.1 (tested with 5.1.41)
     * mysql-connector-java (tested with 5.1.0)
 
-|_. Fedora                            |_. Ubuntu           | _. Mac OS X |
+|_. Fedora                            |_. Ubuntu           |_. Mac OS X |
 | download and install java from sun  | apt-get install ...| ... |
 | yum install scala                   | apt-get install ...| ... |
 | yum install mysql-server            | apt-get install ...| ... |
@@ -25,7 +29,7 @@ The main dependencies are:
 Note: In order to set up mysql on Fedora you may want to
 look at the instructions at e.g.
 
-http://www.flmnh.ufl.edu/linux/install_apache.htm
+http://www.flmnh.ufl.edu/linux/install_apache.htm:http://www.flmnh.ufl.edu/linux/install_apache.htm
 
 ----
 Adding this to the end of /etc/profile  (Note
