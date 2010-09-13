@@ -92,3 +92,7 @@ when you try to run the web server, it can be resolved by decreasing the size of
 ----
 Browse to:
 http://localhost:9000
+
+----
+
+How d'you get it to show up without the portnumber?
