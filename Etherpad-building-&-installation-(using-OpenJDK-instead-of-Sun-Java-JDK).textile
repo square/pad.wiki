@@ -1,0 +1,85 @@
+h1. Etherpad building & installation (using OpenJDK instead of Sun Java JDK)
+
+bq. Tested with Etherpad 1.0.1 on Debian GNU/Linux Lenny (stable) with Scala 2.7.7 backported from Debian GNU/Linux Squeeze (testing).
+The original howto can be found "here":http://forge.bearstech.com/trac/wiki/EtherpadOpenJDK .
+
+h2. Introduction
+
+Etherpad is a web-based collaborative real-time editor.
+
+    * http://etherpad.org/
+    * http://github.com/ether/pad
+    * http://code.google.com/p/etherpad/ 
+
+Get the Etherpad code from one of the sites above.
+
+h2. Install dependencies
+
+Install Scala, OpenJDK and the libmysql-java package. You will also need a MySQL server and the m4 macro processor.
+
+On Debian Lenny (stable), the scala package needs to be backported from Squeeze (testing). http://packages.debian.org/scala
+
+This backported package can be found here (Architecture: all) : http://deb.bearstech.com/scala/
+
+_aptitude install scala openjdk-6-jdk libmysql-java mysql-server m4_
+
+According to the INSTALL recomandation, uninstall the gcj compiler and its libraries.
+
+_aptitude remove gcj '~nlibgcj'_
+
+h2. Hack Etherpad for OpenJDK
+
+Edit the file bin/build.sh and change the paths to match your system. Basicaly, just do a _s/sun/openjdk/_.
+
+_export JAVA_HOME="/usr/lib/jvm/java-6-openjdk/"_
+_export SCALA_HOME="/usr/share/java"_
+_export SCALA_LIBRARY_JAR="/usr/share/java/scala-library.jar"_
+_export MYSQL_CONNECTOR_JAR="/usr/share/java/mysql-connector-java.jar"_
+_export JAVA="/usr/lib/jvm/java-6-openjdk/bin/java"_
+_export SCALA="/usr/bin/scala"_
+_export PATH="/usr/lib/jvm/java-6-openjdk/bin:$PATH"_
+
+Use the following workaround to fix the bug with Rhino. http://icedtea.classpath.org/bugzilla/show_bug.cgi?id=179
+
+_export JAVA_OPTS="-Xbootclasspath/p:lib/rhino-js-1.7r1.jar"_
+
+Then launch the build : ./bin/build.sh.
+
+Edit the file bin/run.sh and change the paths to match your system. Here also a _s/sun/openjdk/_ is enough.
+
+_export JAVA_HOME="/usr/lib/jvm/java-6-openjdk/"_
+_export SCALA_HOME=/usr/share/java_
+_export MYSQL_CONNECTOR_JAR=/usr/share/java/mysql-connector-java.jar_
+_export JAVA="/usr/lib/jvm/java-6-openjdk/bin/java"_
+_export SCALA="/usr/bin/scala"_
+_export PATH="/usr/lib/jvm/java-6-openjdk/bin:$PATH"_
+
+Use the same workaround for Rhino and add the path of the Scala library.
+
+_export JAVA_OPTS="-Xbootclasspath/p:../infrastructure/lib/rhino-js-1.7r1.jar:/usr/share/java/scala-library.jar"_
+
+h2. Customize Etherpad for your system
+
+Edit etherpad/bin/run-local.sh to set a coherent value for the memory usage, for example _MXRAM="256m"_.
+
+Copy _etherpad/etc/etherpad.localdev-default.properties_ to _etherpad/etc/etherpad.local.properties_ and edit it to fit your needs. It contains the settings and the passwords for etherpad.
+
+h2. Create the database
+
+Create a MySQL database etherpad, a database user etherpad and grant him all the privileges on his base. You will need a mysql-client and the commands will look like this :
+
+_CREATE DATABASE etherpad;_
+_GRANT ALL privileges ON etherpad.* TO "etherpad"@"localhost" IDENTIFIED BY 'password';_
+
+or
+
+_CREATE DATABASE etherpad;_
+_CREATE user "etherpad"@"localhost";_
+_SET PASSWORD FOR 'etherpad'@'localhost' =  PASSWORD('password');_
+_GRANT ALL ON etherpad.* TO "etherpad"@"localhost";_
+
+h2. Launch Etherpad and create a init.d script
+
+Run the ./bin/run.sh.
+
+You can write a /etc/init.d/etherpad or edit the exemple in debian/etherpad.init. Don't forget to execute _update-rc.d etherpad defaults 99_.
