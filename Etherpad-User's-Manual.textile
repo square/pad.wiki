@@ -1,0 +1,4 @@
+OK, Etherpad and AppJet have lots of features, not all of which will be documented here immediately,
+but let's start with some basic stuff.
+
+If you browse to http://localhost:9000/PadName?sidebar=0?fullscreen=1, you can turn off the sidebar and make the pad appear full screen -- the opposite of the default settings.  At the moment these appear to be the only options you can set this way.
