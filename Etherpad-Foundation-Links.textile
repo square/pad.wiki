@@ -1,4 +1,4 @@
 * "First foundation meeting":http://etherpad.com/OcfYWSqwqq ("backup":http://doc.etherpad.org/xEc5uv56dG)
-* "Second foundation meeting":http://etherpad.com/EtherpadFoundationMeeting2
+* "Second foundation meeting":http://etherpad.com/EtherpadFoundationMeeting2 ("backup":http://doc.etherpad.org/tl3ccQ57bd)
 * "Third foundation meeting":http://doc.etherpad.org/etherpadmeeting3
 * "High priority issues":http://doc.etherpad.org/mJyAK1bE1z
