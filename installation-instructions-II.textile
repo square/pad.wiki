@@ -72,6 +72,10 @@ grant all privileges on etherpad.* to 'etherpad'@'localhost' identified by 'make
 cd /usr/local/infrastructure/ace
 bin/make normal etherpad
 
+(You man need to run 
+export JAR=jar
+here, see the last post of "this thread":http://groups.google.com/group/etherpad-open-source-discuss/browse_thread/thread/312901045a9eda26)
+
 cd /usr/local/etherpad/etherpad/
 bin/rebuildjar.sh
 
