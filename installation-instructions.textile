@@ -1,4 +1,10 @@
-Etherpad has not been packaged for neat installation. There is a brief guide here:
+Etherpad has not yet been packaged for neat installation.
+Some instructions (testing April 6) that distil the ideas found below can be found
+here: [[installation-instructions-II]].
+
+----
+
+There is a brief guide here:
 
   "http://code.google.com/p/etherpad/wiki/Instructions":http://code.google.com/p/etherpad/wiki/Instructions
 
