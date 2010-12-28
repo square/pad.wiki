@@ -1,4 +1,8 @@
 Welcome to the official Etherpad Foundation wiki!
 
 In addition to the overview documentation you'll find here, please take
-a look at "http://doc.etherpad.org":http://doc.etherpad.org for more details.
+a look at "http://doc.etherpad.org":http://doc.etherpad.org for more details. - actually link is dead, anyone have an up to date one?
+
+Etherpad has been open sourced, at the moment it is functional but basic, these pages detail some use cases, tips and installation instructions:
+
+
