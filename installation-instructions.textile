@@ -19,7 +19,7 @@ and it references a bunch of other things:
     * "http://code.google.com/p/etherpad/wiki/Instructions":http://code.google.com/p/etherpad/wiki/Instructions
     * "http://code.google.com/p/etherpad/wiki/FAQ":http://code.google.com/p/etherpad/wiki/FAQ
     * "https://wiki.ubuntu.com/Etherpad":https://wiki.ubuntu.com/Etherpad
-    * "http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html":http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html
+    * "http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html":http://www.mclear.co.uk/2009/12/configure-etherpad-pro-after.html --> "Not Found"-Error
 
 More sources:
     * http://mclear.co.uk/2010/03/10/installing-etherpad-on-debian/
