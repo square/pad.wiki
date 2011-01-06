@@ -14,8 +14,8 @@ but a more comprehensive and thorough guide which covers installing on CentOS 5.
 
 and it references a bunch of other things:
 
-    * "http://etherpad.com/ep/pne-manual/configuration-guide":http://etherpad.com/ep/pne-manual/configuration-guide --> Error
-    * "http://etherpad.com/ep/pne-manual/installation-guide":http://etherpad.com/ep/pne-manual/installation-guide
+    * "http://etherpad.com/ep/pne-manual/configuration-guide":http://etherpad.com/ep/pne-manual/configuration-guide --> "Not Found"
+    * "http://etherpad.com/ep/pne-manual/installation-guide":http://etherpad.com/ep/pne-manual/installation-guide --> "Not Found"
     * "http://code.google.com/p/etherpad/wiki/Instructions":http://code.google.com/p/etherpad/wiki/Instructions
     * "http://code.google.com/p/etherpad/wiki/FAQ":http://code.google.com/p/etherpad/wiki/FAQ
     * "https://wiki.ubuntu.com/Etherpad":https://wiki.ubuntu.com/Etherpad
