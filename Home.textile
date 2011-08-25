@@ -1,8 +1,5 @@
-Welcome to the official Etherpad Foundation wiki!
+Welcome to the official Etherpad Foundation wiki!  We're moving our documentation to Github from our old server.   In the mean time here are some external links to refer to.
 
-In addition to the overview documentation you'll find here, please take
-a look at "http://doc.etherpad.org":http://doc.etherpad.org for more details. 
+There are two versions of Etherpad.  Etherpad and Etherpad Lite, documentation is split for both projects.  Please refer to the "Etherpad Lite documentation":https://github.com/Pita/etherpad-lite/issues if you are using that.
 
-Etherpad has been open sourced, at the moment it is functional but basic, these pages detail some use cases, tips and installation instructions:
-
-
+"Installing Etherpad":http://mclear.co.uk/2010/03/10/installing-etherpad-on-debian
